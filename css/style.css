@@ -9,24 +9,31 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 75px;
+    scroll-padding-top: 80px;
 }
 
 body {
+    margin: 0;
+    max-width: 100%;
+    overflow-x: hidden;
     background-color: #121212;
     color: #ffffff;
     font-family: Arial, Helvetica, sans-serif;
-    margin: 0;
     line-height: 1.6;
 }
 
 section {
-    scroll-margin-top: 70px;
+    scroll-margin-top: 75px;
 }
 
 .text-secondary {
     color: #adb5bd !important;
 }
+
+.container {
+    max-width: 1140px;
+}
+
 
 /* =========================
    NAVBAR
@@ -34,10 +41,12 @@ section {
 
 .navbar {
     padding: 12px 0;
+    background-color: #181818 !important;
+    border-bottom: 1px solid #303030;
 }
 
 .navbar-brand {
-    font-size: 1.4rem;
+    font-size: 1.5rem;
 }
 
 .nav-link {
@@ -49,13 +58,14 @@ section {
     color: #0d6efd !important;
 }
 
+
 /* =========================
    HERO SECTION
 ========================= */
 
 .hero-section {
-    padding: 90px 0;
-    min-height: 80vh;
+    min-height: 85vh;
+    padding: 110px 0 80px;
     display: flex;
     align-items: center;
     background-color: #121212;
@@ -65,12 +75,13 @@ section {
     margin-bottom: 15px;
 }
 
-.hero-section p {
-    line-height: 1.7;
+.hero-section h3 {
+    font-size: 1.5rem;
 }
 
 .hero-section .lead {
     max-width: 650px;
+    line-height: 1.7;
 }
 
 .profile-placeholder {
@@ -90,147 +101,59 @@ section {
     color: #ffffff;
 }
 
+
 /* =========================
-   GENERAL SECTION STYLES
+   GENERAL SECTIONS
 ========================= */
 
-.about-section,
-.education-section,
-.projects-section,
-.skills-section,
-.contact-section {
-    padding: 55px 0 !important;
+.section-padding {
+    padding: 65px 0;
 }
 
 .section-heading {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto 45px;
+    padding: 0 15px 12px;
+    text-align: center;
+    border-bottom: 3px solid #0d6efd;
+}
+
+.section-heading p {
+    margin-bottom: 8px;
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+
+.section-heading h2 {
+    margin: 0;
     font-size: 2rem;
     font-weight: bold;
-    border-bottom: 3px solid #0d6efd;
-    display: inline-block;
-    padding-bottom: 8px;
-    margin-bottom: 25px !important;
 }
+
 
 /* =========================
    ABOUT SECTION
 ========================= */
 
-.about-section {
-    background-color: #181818;
-}
-
-.about-section p {
-    line-height: 1.7;
-    margin-bottom: 15px;
-}
-
-.about-section .card {
-    background-color: #212529 !important;
-    border: 1px solid #495057 !important;
-}
-
-.about-section .card-body {
-    padding: 22px;
-}
-
-/* =========================
-   EDUCATION SECTION
-========================= */
-
-.education-section {
-    background-color: #181818;
-}
-
-.education-section .card {
-    background-color: #212529 !important;
-    border: 1px solid #495057 !important;
-}
-
-.education-section .card-body {
-    padding: 25px;
-}
-
-.education-section h4 {
-    margin-bottom: 5px;
-}
-
-.education-section h5 {
-    margin-top: 15px;
-    margin-bottom: 8px;
-}
-
-.education-section hr {
-    margin: 15px 0;
-    border-color: #495057;
-}
-
-.education-section .row {
-    margin-top: 8px !important;
-}
-
-.education-section p {
-    margin-bottom: 10px;
-}
-
-.education-section .badge {
-    font-size: 0.85rem;
-    padding: 7px 10px;
-    margin-right: 5px;
-    margin-bottom: 5px;
-}
-
-/* PROJECTS */
-
-.projects-section {
+#about {
     background-color: #121212;
-    padding: 55px 0 !important;
 }
 
-.project-card {
-    background-color: #212529 !important;
-    border: 1px solid #495057 !important;
-    border-radius: 8px;
-    height: 100%;
-    transition: transform 0.2s ease;
+.about-text {
+    max-width: 850px;
+    margin: 0 auto 18px;
+    line-height: 1.8;
 }
 
-.project-card:hover {
-    transform: translateY(-4px);
+.quick-fact {
+    padding: 20px 10px;
 }
 
-.project-card .card-body {
-    padding: 24px;
-}
-
-.project-card .card-title {
-    color: #ffffff;
-    font-size: 1.3rem;
-    font-weight: bold;
-    margin-bottom: 14px;
-}
-
-.project-card .card-text {
-    color: #adb5bd;
-    line-height: 1.6;
-    margin-bottom: 16px;
-}
-
-.project-card .project-tech {
-    color: #adb5bd;
-    margin-bottom: 18px;
-}
-
-.project-card .btn {
-    display: inline-block;
-    width: fit-content;
-}
-
-/* MOBILE */
-
-@media (max-width: 768px) {
-    .project-card .card-body {
-        padding: 18px;
-    }
+.quick-fact h4 {
+    font-size: 1.7rem;
+    margin-bottom: 5px;
 }
 
 
@@ -238,43 +161,259 @@ section {
    SKILLS SECTION
 ========================= */
 
-.skills-section {
-    background-color: #181818;
-}
-
-.skills-section .card {
+#skills {
     background-color: #212529 !important;
-    border: 1px solid #495057 !important;
 }
 
-.skills-section .card-body {
+.skill-card {
+    height: 100%;
     padding: 22px;
+    background-color: #212529;
+    border: 1px solid #495057;
+    border-radius: 8px;
+    transition: transform 0.2s ease,
+                border-color 0.2s ease;
 }
+
+.skill-card:hover {
+    transform: translateY(-4px);
+    border-color: #0d6efd;
+}
+
+.skill-card h5 {
+    color: #0d6efd;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.skill-card p {
+    color: #adb5bd;
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
 
 /* =========================
-   CONTACT SECTION
+   EDUCATION SECTION
 ========================= */
 
-.contact-section {
+#education {
     background-color: #121212;
 }
 
-.contact-section .form-control {
+.education-card {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 25px;
+    background-color: #212529;
+    border: 1px solid #495057;
+    border-radius: 8px;
+}
+
+.education-card h4 {
+    font-size: 1.35rem;
+    margin-bottom: 5px;
+}
+
+.education-card h6 {
+    font-size: 1.05rem;
+    margin-bottom: 5px;
+}
+
+.education-card hr {
+    border-color: #495057;
+    margin: 18px 0;
+}
+
+.education-card p {
+    line-height: 1.7;
+}
+
+.education-card .badge {
+    height: fit-content;
+    white-space: nowrap;
+}
+
+
+/* =========================
+   PROJECTS SECTION
+========================= */
+
+#projects {
+    background-color: #212529 !important;
+}
+
+.project-search {
+    width: 100%;
+    max-width: 500px;
+}
+
+.project-search .form-control {
+    width: 100%;
+    padding: 12px 15px;
     background-color: #212529;
     border: 1px solid #495057;
     color: #ffffff;
+    border-radius: 8px;
 }
 
-.contact-section .form-control:focus {
+.project-search .form-control::placeholder {
+    color: #adb5bd;
+}
+
+.project-search .form-control:focus {
     background-color: #212529;
     color: #ffffff;
     border-color: #0d6efd;
     box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.2);
 }
 
-.contact-section .form-control::placeholder {
-    color: #adb5bd;
+.project-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
 }
+
+.filter-btn {
+    min-width: 85px;
+}
+
+.project-card {
+    height: 100%;
+    background-color: #212529;
+    border: 1px solid #495057;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s ease,
+                border-color 0.2s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    border-color: #0d6efd;
+}
+
+.project-card-content {
+    height: 100%;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.project-card h4 {
+    color: #ffffff;
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+.project-card p {
+    color: #adb5bd;
+    line-height: 1.7;
+}
+
+.project-card .project-tech {
+    margin-top: auto;
+    margin-bottom: 18px;
+    color: #adb5bd;
+    font-size: 0.95rem;
+}
+
+.project-card .btn {
+    display: inline-block;
+    width: fit-content;
+    margin-top: 5px;
+}
+
+
+/* =========================
+   EXPERIENCE SECTION
+========================= */
+
+#experience {
+    background-color: #121212;
+}
+
+.experience-card {
+    width: 100%;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 24px;
+    background-color: #212529;
+    border: 1px solid #495057;
+    border-radius: 8px;
+}
+
+.experience-card h4 {
+    font-size: 1.3rem;
+    margin-bottom: 5px;
+}
+
+.experience-card h6 {
+    margin-bottom: 8px;
+}
+
+.experience-card p {
+    color: #adb5bd;
+    line-height: 1.7;
+}
+
+.experience-card .badge {
+    height: fit-content;
+    white-space: nowrap;
+}
+
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+#contact {
+    background-color: #212529 !important;
+}
+
+#contact > .container > p {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.7;
+}
+
+
+/* =========================
+   CONTACT MODAL
+========================= */
+
+#contactModal .modal-content {
+    background-color: #212529 !important;
+    color: #ffffff;
+    border: 1px solid #495057;
+    border-radius: 10px;
+}
+
+#contactModal .modal-header,
+#contactModal .modal-footer {
+    border-color: #495057;
+}
+
+#contactModal .modal-body {
+    padding: 25px;
+}
+
+#contactModal .modal-body a {
+    color: #6ea8fe;
+    text-decoration: none;
+}
+
+#contactModal .modal-body a:hover {
+    text-decoration: underline;
+}
+
 
 /* =========================
    BUTTONS
@@ -290,261 +429,39 @@ section {
     border-color: #0b5ed7;
 }
 
+.btn-outline-primary {
+    color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.btn-outline-primary:hover {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+    color: #ffffff;
+}
+
+
 /* =========================
    FOOTER
 ========================= */
 
-footer {
+.footer-section {
+    padding: 22px 10px;
     background-color: #181818;
-    padding: 20px 0;
-    text-align: center;
-    color: #adb5bd;
+    border-top: 1px solid #303030;
 }
+
+.footer-section p {
+    margin: 0;
+}
+
 
 /* =========================
    RESPONSIVE DESIGN
 ========================= */
 
-@media (max-width: 768px) {
-
-    .hero-section {
-        padding: 70px 0;
-        min-height: auto;
-        text-align: center;
-    }
-
-    .hero-section h1 {
-        font-size: 2.5rem;
-    }
-
-    .profile-placeholder {
-        width: 170px;
-        height: 170px;
-    }
-
-    .profile-placeholder span {
-        font-size: 50px;
-    }
-
-    .about-section,
-    .education-section,
-    .projects-section,
-    .skills-section,
-    .contact-section {
-        padding: 40px 0 !important;
-    }
-
-    .section-heading {
-        font-size: 1.7rem;
-    }
-
-    .education-section .card-body,
-    .projects-section .card-body {
-        padding: 18px;
-    }
-
-    .nav-link {
-        margin-left: 0;
-    }
-}
-
-
-/* SKILLS SECTION */
-
-.skills-section {
-    background-color: #121212;
-    padding: 45px 0 !important;
-}
-
-.skill-card {
-    background-color: #212529;
-    border: 1px solid #495057;
-    border-radius: 8px;
-    padding: 18px;
-    height: 100%;
-    transition: transform 0.2s ease;
-}
-
-.skill-card:hover {
-    transform: translateY(-3px);
-}
-
-.skill-card h5 {
-    color: #0d6efd;
-    font-size: 1.05rem;
-    font-weight: bold;
-    margin-bottom: 10px;
-}
-
-.skill-card p {
-    color: #adb5bd;
-    margin-bottom: 0;
-    line-height: 1.5;
-}
-
-/* EDUCATION SECTION */
-
-.education-section {
-    background-color: #181818;
-    padding: 40px 0 !important;
-}
-
-.education-card {
-    background-color: #212529 !important;
-    border: 1px solid #495057 !important;
-    border-radius: 8px;
-}
-
-.education-card .card-body {
-    padding: 22px;
-}
-
-.education-card h4 {
-    font-size: 1.3rem;
-    margin-bottom: 5px;
-}
-
-.education-card h6 {
-    margin-top: 12px;
-    margin-bottom: 5px;
-}
-
-.education-details p {
-    color: #adb5bd;
-    margin-bottom: 8px;
-}
-
-/* MOBILE */
-
-@media (max-width: 768px) {
-    .skill-card {
-        padding: 15px;
-    }
-
-    .education-card .card-body {
-        padding: 18px;
-    }
-}
-
-
-
-/* EXPERIENCE SECTION */
-
-.experience-section {
-    background-color: #121212;
-    padding: 45px 0 !important;
-}
-
-.experience-card {
-    background-color: #212529 !important;
-    border: 1px solid #495057 !important;
-    border-radius: 8px;
-}
-
-.experience-card .card-body {
-    padding: 22px;
-}
-
-.experience-card h4 {
-    font-size: 1.3rem;
-    margin-bottom: 5px;
-}
-
-.experience-card h6 {
-    margin-bottom: 8px;
-}
-
-.experience-card p,
-.experience-card li {
-    color: #adb5bd;
-    line-height: 1.6;
-}
-
-.experience-card ul {
-    padding-left: 20px;
-    margin-bottom: 0;
-}
-
-
-
-/* CONTACT SECTION */
-
-.contact-section {
-    background-color: #181818;
-    padding: 55px 0 !important;
-}
-
-.contact-intro {
-    color: #adb5bd;
-    max-width: 650px;
-    margin: 0 auto 30px;
-    line-height: 1.7;
-}
-
-.contact-content {
-    background-color: #212529;
-    border: 1px solid #495057;
-    border-radius: 8px;
-    max-width: 750px;
-    margin: 0 auto;
-    padding: 30px;
-}
-
-.contact-content h4 {
-    margin-bottom: 15px;
-}
-
-.contact-content p {
-    color: #adb5bd;
-    line-height: 1.7;
-}
-
-.contact-section a {
-    color: #6ea8fe;
-    text-decoration: none;
-}
-
-.contact-section a:hover {
-    text-decoration: underline;
-}
-
-/* CONTACT MODAL */
-
-#contactModal .modal-content {
-    border: 1px solid #495057;
-    border-radius: 10px;
-}
-
-#contactModal .modal-body {
-    padding: 25px;
-}
-
-#contactModal .modal-body h6 {
-    font-weight: bold;
-    margin-bottom: 8px;
-}
-
-
-
-/* =================================
-   MOBILE RESPONSIVENESS
-================================= */
-
-/* Prevent horizontal scrolling */
-html,
-body {
-    max-width: 100%;
-    overflow-x: hidden;
-}
-
-.container {
-    width: 100%;
-}
-
-/* Tablets and smaller screens */
 @media (max-width: 991px) {
 
-    /* Navbar */
     .navbar {
         padding: 10px 15px;
     }
@@ -558,10 +475,9 @@ body {
         padding: 10px 0;
     }
 
-    /* Hero */
     .hero-section {
         min-height: auto;
-        padding: 75px 0;
+        padding: 100px 0 65px;
         text-align: center;
     }
 
@@ -575,39 +491,31 @@ body {
     }
 }
 
-/* Mobile phones */
+
 @media (max-width: 767px) {
 
-    /* General sections */
-    .about-section,
-    .skills-section,
-    .education-section,
-    .projects-section,
-    .experience-section,
-    .contact-section {
-        padding: 35px 0 !important;
+    .section-padding {
+        padding: 45px 0;
     }
 
     .section-heading {
-        font-size: 1.7rem;
-        margin-bottom: 20px !important;
+        margin-bottom: 30px;
     }
 
-    /* Hero */
+    .section-heading h2 {
+        font-size: 1.7rem;
+    }
+
     .hero-section {
-        padding: 55px 15px;
+        padding: 85px 15px 50px;
     }
 
     .hero-section h1 {
         font-size: 2.4rem;
     }
 
-    .hero-section h2 {
+    .hero-section h3 {
         font-size: 1.2rem;
-    }
-
-    .hero-section p {
-        font-size: 1rem;
     }
 
     .hero-section .btn {
@@ -623,54 +531,30 @@ body {
         font-size: 45px;
     }
 
-    /* About */
-    .about-section .card {
-        margin-top: 20px;
+    .quick-fact {
+        padding: 12px 5px;
     }
 
-    /* Skills */
+    .quick-fact h4 {
+        font-size: 1.4rem;
+    }
+
     .skill-card {
-        padding: 16px;
-    }
-
-    .skill-card h5 {
-        font-size: 1rem;
-    }
-
-    .skill-card p {
-        font-size: 0.9rem;
-    }
-
-    /* Education */
-    .education-card .card-body {
         padding: 18px;
     }
 
-    .education-card h4 {
+    .education-card,
+    .experience-card {
+        padding: 18px;
+    }
+
+    .education-card h4,
+    .experience-card h4 {
         font-size: 1.2rem;
     }
 
-    .education-details {
-        text-align: left !important;
-        margin-top: 15px;
-    }
-
-    /* Projects */
-    .projects-section .row {
-        row-gap: 16px;
-    }
-
-    .project-card .card-body {
-        padding: 18px;
-    }
-
-    .project-card .card-title {
-        font-size: 1.15rem;
-    }
-
-    .project-card .card-text,
-    .project-card .project-tech {
-        font-size: 0.92rem;
+    .project-card-content {
+        padding: 20px;
     }
 
     .project-card .btn {
@@ -678,39 +562,19 @@ body {
         text-align: center;
     }
 
-    /* Experience */
-    .experience-card .card-body {
-        padding: 18px;
+    .project-search {
+        max-width: 100%;
     }
 
-    .experience-card h4 {
-        font-size: 1.2rem;
+    .project-filters {
+        gap: 6px;
     }
 
-    .experience-card ul {
-        padding-left: 20px;
+    .filter-btn {
+        font-size: 0.9rem;
+        padding: 8px 12px;
     }
 
-    /* Contact */
-    .contact-content {
-        padding: 22px 16px;
-    }
-
-    .contact-content h4 {
-        font-size: 1.2rem;
-    }
-
-    .contact-intro,
-    .contact-content p {
-        font-size: 0.95rem;
-    }
-
-    .contact-content .btn {
-        width: 100%;
-        font-size: 1rem;
-    }
-
-    /* Modal */
     #contactModal .modal-dialog {
         margin: 15px;
     }
@@ -719,112 +583,37 @@ body {
         padding: 18px;
         overflow-wrap: anywhere;
     }
-
-    /* Footer */
-    footer {
-        padding: 18px 10px;
-        font-size: 0.9rem;
-    }
 }
 
-/* Very small phones */
+
 @media (max-width: 400px) {
 
     .hero-section h1 {
         font-size: 2rem;
     }
 
-    .section-heading {
-        font-size: 1.5rem;
-    }
-
-    .profile-placeholder {
-        width: 125px;
-        height: 125px;
-    }
-
-    .profile-placeholder span {
-        font-size: 38px;
-    }
-
-    .project-card .btn {
-        font-size: 0.9rem;
-        padding: 9px 12px;
-    }
-}
-
-
-@media (max-width: 767px) {
-    .hero-section {
-        padding: 45px 15px;
-    }
-
-    .hero-section .col-lg-5 {
-        margin-top: 20px !important;
-    }
-
-    .profile-placeholder {
-        width: 140px;
-        height: 140px;
-    }
-
-    .profile-placeholder span {
-        font-size: 42px;
-    }
-}
-
-@media (max-width: 400px) {
     .hero-section .btn {
         display: block;
         width: 100%;
         max-width: 250px;
         margin: 10px auto;
     }
+
+    .section-heading h2 {
+        font-size: 1.5rem;
+    }
+
+    .profile-placeholder {
+        width: 130px;
+        height: 130px;
+    }
+
+    .profile-placeholder span {
+        font-size: 38px;
+    }
+
+    .filter-btn {
+        font-size: 0.85rem;
+        padding: 7px 10px;
+    }
 }
-
-
-// Project filtering
-
-// Get all filter buttons and project cards
-const filterButtons = document.querySelectorAll(".filter-btn");
-const projects = document.querySelectorAll(".project-item");
-
-// Add a click event to each filter button
-filterButtons.forEach(button => {
-
-    button.addEventListener("click", function () {
-
-        // Get the selected category
-        const selectedFilter = this.getAttribute("data-filter");
-
-        // Check every project
-        projects.forEach(project => {
-
-            // Get the categories assigned to the project
-            const categories = project.getAttribute("data-category");
-
-            // Show all projects or only matching categories
-            if (selectedFilter === "all" ||
-                categories.split(" ").includes(selectedFilter)) {
-
-                project.classList.remove("d-none");
-
-            } else {
-
-                project.classList.add("d-none");
-
-            }
-        });
-
-        // Update the active filter button
-        filterButtons.forEach(btn => {
-            btn.classList.remove("btn-primary", "active");
-            btn.classList.add("btn-outline-light");
-        });
-
-        this.classList.remove("btn-outline-light");
-        this.classList.add("btn-primary", "active");
-
-    });
-
-});
