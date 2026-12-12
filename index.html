@@ -5,64 +5,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Annes Nouara | Developer Portfolio</title>
+    <title>Annes Nouara | Portfolio</title>
 
-    <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Custom CSS -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <!-- Website content goes here -->
-
-
-<!-- Navigation Bar -->
+<!-- NAVBAR -->
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
     <div class="container">
 
-        <!-- Website name -->
-        <a class="navbar-brand fw-bold" href="#home">
-            Annes.dev
-        </a>
+        <a class="navbar-brand fw-bold" href="#home">Annes.dev</a>
 
-        <!-- Mobile menu button -->
         <button class="navbar-toggler" type="button"
                 data-bs-toggle="collapse"
-                data-bs-target="#navbarContent">
+                data-bs-target="#navbarContent"
+                aria-controls="navbarContent"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
 
-        <!-- Navigation links -->
         <div class="collapse navbar-collapse" id="navbarContent">
             <ul class="navbar-nav ms-auto">
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#home">Home</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#about">About</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#education">Education</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#projects">Projects</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#skills">Skills</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#contact">Contact</a>
-                </li>
-
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
             </ul>
         </div>
 
@@ -70,27 +44,23 @@
 </nav>
 
 
-<!-- Hero Section -->
+<!-- HERO SECTION -->
 <section id="home" class="hero-section">
     <div class="container">
         <div class="row align-items-center">
 
-            <!-- Introduction -->
             <div class="col-lg-7">
                 <p class="text-primary fw-bold">COMPUTING STUDENT</p>
 
-                <h1 class="display-4 fw-bold">
-                    Hi, I'm Annes.
-                </h1>
+                <h1 class="display-4 fw-bold">Hi, I'm Annes.</h1>
 
                 <h2 class="h4 text-secondary mb-3">
                     Computing with Software Development
                 </h2>
 
                 <p class="lead">
-                    I'm a computing student interested in software
-                    development, cloud technologies and building
-                    practical applications.
+                    I'm a computing student interested in software development,
+                    cloud technologies and building practical applications.
                 </p>
 
                 <a href="#projects" class="btn btn-primary me-2">
@@ -102,7 +72,6 @@
                 </a>
             </div>
 
-            <!-- Profile Image -->
             <div class="col-lg-5 text-center mt-5 mt-lg-0">
                 <div class="profile-placeholder">
                     <span>AN</span>
@@ -114,11 +83,14 @@
 </section>
 
 
+<!-- ABOUT SECTION -->
 <section id="about" class="about-section py-5">
     <div class="container">
-        <h2 class="section-heading mb-4">About Me</h2>
+
+        <h2 class="section-heading">About Me</h2>
 
         <div class="row align-items-center">
+
             <div class="col-lg-8">
                 <p class="lead">
                     I'm a Computing with Software Development student at
@@ -146,20 +118,23 @@
                 <div class="card bg-dark border-secondary">
                     <div class="card-body">
                         <h5 class="card-title">Quick Facts</h5>
-                        <p class="mb-2"><strong>Location:</strong> Dublin, Ireland</p>
-                        <p class="mb-2"><strong>University:</strong> TU Dublin</p>
-                        <p class="mb-2"><strong>Course:</strong> Computing with Software Development</p>
+                        <p><strong>Location:</strong> Dublin, Ireland</p>
+                        <p><strong>University:</strong> TU Dublin</p>
+                        <p><strong>Course:</strong> Computing with Software Development</p>
                         <p class="mb-0"><strong>Interests:</strong> Software Development, Cloud and Technology</p>
                     </div>
                 </div>
             </div>
+
         </div>
     </div>
 </section>
 
 
+<!-- SKILLS SECTION -->
 <section id="skills" class="skills-section py-5">
     <div class="container">
+
         <h2 class="section-heading">Technical Skills</h2>
 
         <div class="row g-3">
@@ -211,17 +186,21 @@
 </section>
 
 
-
+<!-- EDUCATION SECTION -->
 <section id="education" class="education-section py-5">
     <div class="container">
+
         <h2 class="section-heading">Education</h2>
 
         <div class="card education-card">
             <div class="card-body">
+
                 <div class="d-flex flex-column flex-md-row justify-content-between">
+
                     <div>
                         <h4>Technological University Dublin</h4>
                         <p class="text-primary mb-2">Tallaght Campus</p>
+
                         <h6>BSc in Computing with Software Development</h6>
                         <p class="text-secondary mb-0">Level 8 Degree</p>
                     </div>
@@ -229,8 +208,9 @@
                     <div class="education-details text-md-end mt-3 mt-md-0">
                         <p>September 2023 – Present</p>
                         <p>Expected Graduation: 2027</p>
-                        <p>Current GPA: 3.6</p>
+                        <p>Current GPA: 3.2</p>
                     </div>
+
                 </div>
             </div>
         </div>
@@ -238,97 +218,159 @@
 </section>
 
 
+<!-- PROJECTS SECTION -->
 <section id="projects" class="projects-section py-5">
     <div class="container">
-        <h2 class="section-heading mb-4">My Projects</h2>
+
+        <h2 class="section-heading">My Projects</h2>
 
         <p class="text-secondary mb-4">
-            Here are some of the applications I have developed through college work and personal projects.
+            Here are some of the applications I have developed
+            through college work and personal projects.
         </p>
+
+        <!-- PROJECT FILTER BUTTONS -->
+        <div class="project-filters mb-4">
+
+            <button class="btn btn-primary filter-btn active"
+                    data-filter="all">
+                All
+            </button>
+
+            <button class="btn btn-outline-light filter-btn"
+                    data-filter="fullstack">
+                Full Stack
+            </button>
+
+            <button class="btn btn-outline-light filter-btn"
+                    data-filter="frontend">
+                Frontend
+            </button>
+
+            <button class="btn btn-outline-light filter-btn"
+                    data-filter="backend">
+                Backend
+            </button>
+
+        </div>
+
 
         <div class="row g-4">
 
-            <div class="col-md-6">
+            <!-- E-COMMERCE -->
+            <div class="col-md-6 project-item" data-category="fullstack">
                 <div class="card project-card">
                     <div class="card-body">
+
                         <h5 class="card-title">E-commerce Website</h5>
+
                         <p class="card-text">
-                            Co-developed a full-stack e-commerce platform with two other students.
-                            Includes user authentication, product management, shopping cart
-                            functionality and Stripe checkout integration.
+                            Co-developed a full-stack e-commerce platform
+                            with two other students. Includes user authentication,
+                            product management, shopping cart functionality
+                            and Stripe checkout integration.
                         </p>
+
                         <p class="project-tech">
-                            <strong>Technologies:</strong> Python, Django, HTML, CSS, SQLite, Stripe
+                            <strong>Technologies:</strong>
+                            Python, Django, HTML, CSS, SQLite, Stripe
                         </p>
+
                         <a href="https://annesn.pythonanywhere.com/"
                            target="_blank" rel="noopener noreferrer"
                            class="btn btn-primary">
                             View Live Website
                         </a>
+
                     </div>
                 </div>
             </div>
 
-            <div class="col-md-6">
+
+            <!-- CLOUD PLAYLIST -->
+            <div class="col-md-6 project-item" data-category="fullstack backend">
                 <div class="card project-card">
                     <div class="card-body">
+
                         <h5 class="card-title">Cloud Playlist Tracker</h5>
+
                         <p class="card-text">
-                            Developed a full-stack application for managing music tracks and playlists.
-                            Built REST API endpoints using FastAPI, database models with SQLAlchemy
+                            Developed a full-stack application for managing
+                            music tracks and playlists. Built REST API endpoints
+                            using FastAPI, database models with SQLAlchemy
                             and schema validation using Pydantic.
                         </p>
+
                         <p class="project-tech">
-                            <strong>Technologies:</strong> Python, FastAPI, SQLAlchemy, SQLite, SvelteKit
+                            <strong>Technologies:</strong>
+                            Python, FastAPI, SQLAlchemy, SQLite, SvelteKit
                         </p>
+
                         <a href="https://github.com/AnnesNouara/Cloud-Playlist"
                            target="_blank" rel="noopener noreferrer"
                            class="btn btn-outline-light">
                             View GitHub
                         </a>
+
                     </div>
                 </div>
             </div>
 
-            <div class="col-md-6">
+
+            <!-- BFM CARWASH -->
+            <div class="col-md-6 project-item" data-category="frontend">
                 <div class="card project-card">
                     <div class="card-body">
+
                         <h5 class="card-title">BFM Carwash Website</h5>
+
                         <p class="card-text">
-                            Developed a responsive website for a car wash business,
-                            featuring service information, pricing and an online
-                            booking system.
+                            Developed a responsive website for a car wash
+                            business, featuring service information, pricing
+                            and an online booking system.
                         </p>
+
                         <p class="project-tech">
-                            <strong>Technologies:</strong> SvelteKit, TypeScript, Tailwind CSS, Drizzle ORM
+                            <strong>Technologies:</strong>
+                            SvelteKit, TypeScript, Tailwind CSS, Drizzle ORM
                         </p>
+
                         <a href="https://bfm-carwash.vercel.app/"
                            target="_blank" rel="noopener noreferrer"
                            class="btn btn-primary">
                             View Live Website
                         </a>
+
                     </div>
                 </div>
             </div>
 
-            <div class="col-md-6">
+
+            <!-- FOOTBALL EXPLORER -->
+            <div class="col-md-6 project-item" data-category="fullstack backend">
                 <div class="card project-card">
                     <div class="card-body">
+
                         <h5 class="card-title">FootballExplorer</h5>
+
                         <p class="card-text">
-                            Developed a football information application using the
-                            Football-Data.org API. Users can explore competitions,
-                            teams, fixtures and league standings through a Blazor
-                            frontend and ASP.NET Core backend.
+                            Developed a football information application using
+                            the Football-Data.org API. Users can explore
+                            competitions, teams, fixtures and league standings
+                            through a Blazor frontend and ASP.NET Core backend.
                         </p>
+
                         <p class="project-tech">
-                            <strong>Technologies:</strong> C#, Blazor WebAssembly, ASP.NET Core, REST APIs
+                            <strong>Technologies:</strong>
+                            C#, Blazor WebAssembly, ASP.NET Core, REST APIs
                         </p>
+
                         <a href="https://footballexplorer-wgze.netlify.app/"
                            target="_blank" rel="noopener noreferrer"
                            class="btn btn-primary">
                             View Live Website
                         </a>
+
                     </div>
                 </div>
             </div>
@@ -338,21 +380,23 @@
 </section>
 
 
+<!-- EXPERIENCE SECTION -->
 <section id="experience" class="experience-section py-5">
     <div class="container">
+
         <h2 class="section-heading">Experience</h2>
 
+        <!-- IBM INDUSTRY PROJECT -->
         <div class="card experience-card">
             <div class="card-body">
+
                 <div class="d-flex flex-column flex-md-row justify-content-between">
                     <div>
                         <h4>IBM Industry Project</h4>
                         <h6 class="text-primary">Technological University Dublin</h6>
                     </div>
 
-                    <span class="text-secondary">
-                        2026 – Present
-                    </span>
+                    <span class="text-secondary">2026 – Present</span>
                 </div>
 
                 <hr class="border-secondary">
@@ -364,11 +408,9 @@
                 </p>
 
                 <p>
-                    Working with an industry-focused project team,
-                    gaining exposure to enterprise software development,
-                    workflow orchestration and emerging technologies.
-                    The programme also includes IBM-led technical
-                    sessions and software development learning.
+                    Gaining exposure to enterprise software development,
+                    workflow orchestration and emerging technologies
+                    through project work and IBM-led technical sessions.
                 </p>
 
                 <div class="mt-3">
@@ -377,20 +419,22 @@
                     <span class="badge bg-primary me-2">Software Development</span>
                     <span class="badge bg-primary me-2">MCP</span>
                 </div>
+
             </div>
         </div>
 
+
+        <!-- TESCO -->
         <div class="card experience-card mt-3">
             <div class="card-body">
+
                 <div class="d-flex flex-column flex-md-row justify-content-between">
                     <div>
                         <h4>Customer Assistant</h4>
                         <h6 class="text-primary">Tesco</h6>
                     </div>
 
-                    <span class="text-secondary">
-                        April 2025 – Present
-                    </span>
+                    <span class="text-secondary">April 2025 – Present</span>
                 </div>
 
                 <hr class="border-secondary">
@@ -401,12 +445,15 @@
                     <li>Use internal systems for product information, pricing and label management.</li>
                     <li>Maintain pricing accuracy and promotional standards during product changeovers.</li>
                 </ul>
+
             </div>
         </div>
+
     </div>
 </section>
 
 
+<!-- CONTACT SECTION -->
 <section id="contact" class="contact-section py-5">
     <div class="container text-center">
 
@@ -415,10 +462,11 @@
         <p class="contact-intro">
             I'm always interested in connecting with other developers,
             discussing projects and exploring new opportunities.
-            Feel free to get in touch using the details below.
+            Feel free to get in touch.
         </p>
 
         <div class="contact-content">
+
             <h4>Let's Connect</h4>
 
             <p>
@@ -433,12 +481,13 @@
                     data-bs-target="#contactModal">
                 View Contact Information
             </button>
-        </div>
 
+        </div>
     </div>
 </section>
 
 
+<!-- CONTACT MODAL -->
 <div class="modal fade" id="contactModal" tabindex="-1"
      aria-labelledby="contactModalLabel" aria-hidden="true">
 
@@ -446,6 +495,7 @@
         <div class="modal-content bg-dark text-white">
 
             <div class="modal-header border-secondary">
+
                 <h5 class="modal-title" id="contactModalLabel">
                     My Contact Information
                 </h5>
@@ -455,6 +505,7 @@
                         data-bs-dismiss="modal"
                         aria-label="Close">
                 </button>
+
             </div>
 
             <div class="modal-body">
@@ -501,14 +552,19 @@
 </div>
 
 
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <p class="mb-0">
+            &copy; 2026 Annes Nouara. Built with HTML, CSS, Bootstrap and JavaScript.
+        </p>
+    </div>
+</footer>
 
 
-
-    <!-- Bootstrap JavaScript -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-
-    <!-- Custom JavaScript -->
-    <script src="js/script.js"></script>
+<!-- JAVASCRIPT -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
 
 </body>
 </html>
